@@ -1,0 +1,65 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "as_of": "2026-11-28",
+    "counts": {
+      "due_today": 1,
+      "expired": 1,
+      "active": 1,
+      "collected": 0,
+      "collected_late": 1,
+      "not_ready": 1
+    },
+    "due_today": [
+      "A17"
+    ],
+    "expired": [
+      "A18"
+    ],
+    "holds": [
+      {
+        "id": "A18",
+        "title": "Night Sky",
+        "ready_on": "2026-11-19",
+        "expires_on": "2026-11-26",
+        "picked_up_on": null,
+        "status": "expired"
+      },
+      {
+        "id": "B12",
+        "title": "Birds at Dusk",
+        "ready_on": "2026-11-20",
+        "expires_on": "2026-11-26",
+        "picked_up_on": "2026-11-28",
+        "status": "collected_late"
+      },
+      {
+        "id": "A17",
+        "title": "Coastal Atlas",
+        "ready_on": "2026-11-21",
+        "expires_on": "2026-11-28",
+        "picked_up_on": null,
+        "status": "due_today"
+      },
+      {
+        "id": "B04",
+        "title": "Paper Garden",
+        "ready_on": "2026-11-24",
+        "expires_on": "2026-12-01",
+        "picked_up_on": null,
+        "status": "active"
+      },
+      {
+        "id": "C04",
+        "title": "Stone Map",
+        "ready_on": "2026-11-29",
+        "expires_on": "2026-12-03",
+        "picked_up_on": null,
+        "status": "not_ready"
+      }
+    ]
+  }
+}

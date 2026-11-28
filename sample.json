@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-11-28",
+  "open_weekdays": [
+    "Tue",
+    "Wed",
+    "Thu",
+    "Sat"
+  ],
+  "closures": [
+    "2026-11-25"
+  ],
+  "hold_open_days": 3,
+  "holds": [
+    {
+      "id": "A17",
+      "title": "Coastal Atlas",
+      "ready_on": "2026-11-21"
+    },
+    {
+      "id": "A18",
+      "title": "Night Sky",
+      "ready_on": "2026-11-19"
+    },
+    {
+      "id": "B04",
+      "title": "Paper Garden",
+      "ready_on": "2026-11-24"
+    },
+    {
+      "id": "B12",
+      "title": "Birds at Dusk",
+      "ready_on": "2026-11-20",
+      "picked_up_on": "2026-11-28"
+    },
+    {
+      "id": "C04",
+      "title": "Stone Map",
+      "ready_on": "2026-11-29"
+    }
+  ]
+}
