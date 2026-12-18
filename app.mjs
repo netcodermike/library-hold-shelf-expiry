@@ -75,7 +75,12 @@ function analyze(data) {
     };
   });
   rows.sort((a, b) => a.expires_on.localeCompare(b.expires_on) || a.id.localeCompare(b.id, 'en'));
+  const next = rows.find(row => row.status === 'active')?.expires_on;
   return {
+    next_expiry: next ? {
+      date: next,
+      ids: rows.filter(row => row.status === 'active' && row.expires_on === next).map(row => row.id),
+    } : null,
     as_of: data.as_of, counts,
     due_today: rows.filter(row => row.status === 'due_today').map(row => row.id),
     expired: rows.filter(row => row.status === 'expired').map(row => row.id),
@@ -85,7 +90,7 @@ function analyze(data) {
 
 try {
   if (process.argv.length !== 3) throw new Error('Usage: node app.mjs input.json')
-  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8')))))
+  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8').replace(/^\uFEFF/, '')))))
 } catch (error) {
   console.error(error.message)
   process.exitCode = 2

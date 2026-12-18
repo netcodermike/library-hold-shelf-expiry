@@ -19,3 +19,7 @@ List open weekdays (Sun through Sat), date-specific closures, and the number of 
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `next_expiry`
+
+Show the next expiry date and all active hold IDs due then, excluding pickups and items due today. JSON input supports UTF-8 with or without a byte order mark.
